@@ -70,9 +70,9 @@ export const PORTFOLIO_DATA = {
     },
     secondaryCta: {
       label: 'Download CV',
-      href: '/Prajita_Dhakal_CV.pdf',
+      href: '/images/Prajita_Dhakal_CV.pdf',
     },
-    profileImage: '/images/profile.jpg',
+    profileImage: '/images/profile.jpeg',
     initials: 'PD',
   },
   socials: {

@@ -113,7 +113,7 @@ export function HeroSection() {
               <div className="flex h-full w-full flex-col items-center justify-between p-6 bg-secondary/45 text-foreground select-none">
                 <div className="flex w-full items-center justify-between font-mono text-[11px] text-muted-foreground">
                   <span>PORTRAIT</span>
-                  <span>/images/profile.jpg</span>
+                  <span>/images/profile.jpeg</span>
                 </div>
 
                 <div className="flex flex-col items-center justify-center">
