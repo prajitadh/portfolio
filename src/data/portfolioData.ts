@@ -347,6 +347,6 @@ export const PORTFOLIO_DATA = {
       'Open to collaborating on enterprise software architecture, Robotic Process Automation (RPA) pipelines, and applied data or AI engineering roles.',
   },
   footer: {
-    text: '© 2026 Prajita Dhakal • Built with React, shadcn/ui & Tailwind CSS',
+    text: '© 2026 Prajita Dhakal',
   },
 };

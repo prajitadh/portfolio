@@ -110,28 +110,13 @@ export function HeroSection() {
                 className="h-full w-full object-cover"
               />
             ) : (
-              <div className="flex h-full w-full flex-col items-center justify-between p-6 bg-secondary/45 text-foreground select-none">
-                <div className="flex w-full items-center justify-between font-mono text-[11px] text-muted-foreground">
-                  <span>PORTRAIT</span>
-                  <span>/images/profile.jpeg</span>
+              <div className="flex h-full w-full flex-col items-center justify-center p-6 bg-secondary/45 text-foreground select-none">
+                <div className="flex h-28 w-28 items-center justify-center rounded-2xl border border-border bg-card">
+                  <span className="font-mono text-4xl font-medium tracking-tight text-primary">
+                    {hero.initials}
+                  </span>
                 </div>
-
-                <div className="flex flex-col items-center justify-center">
-                  <div className="flex h-28 w-28 items-center justify-center rounded-2xl border border-border bg-card">
-                    <span className="font-mono text-4xl font-medium tracking-tight text-primary">
-                      {hero.initials}
-                    </span>
-                  </div>
-                  <p className="mt-4 text-sm font-medium text-foreground">{hero.name}</p>
-                  <p className="mt-1 font-mono text-xs text-muted-foreground">
-                    Computer Engineer
-                  </p>
-                </div>
-
-                <div className="flex w-full items-center justify-between border-t border-border pt-3 font-mono text-[11px] text-muted-foreground">
-                  <span>Kathmandu, NP</span>
-                  <span>27.7172° N</span>
-                </div>
+                <p className="mt-4 text-sm font-medium text-foreground">{hero.name}</p>
               </div>
             )}
           </div>
